@@ -1,5 +1,6 @@
 import ESASessionService from 'ember-simple-auth/services/session';
 import RSVP from 'rsvp';
+import WelcomeModal from 'ghost-admin/components/modals/welcome';
 import {configureScope} from '@sentry/ember';
 import {getOwner} from '@ember/application';
 import {inject} from 'ghost-admin/decorators/inject';
@@ -22,6 +23,7 @@ export default class SessionService extends ESASessionService {
     @service membersUtils;
     @service stateBridge;
     @service themeManagement;
+    @service modals;
 
     @inject config;
 
@@ -89,6 +91,7 @@ export default class SessionService extends ESASessionService {
             }
 
             super.handleAuthentication('home');
+            this.modals.open(WelcomeModal);
         });
     }
 

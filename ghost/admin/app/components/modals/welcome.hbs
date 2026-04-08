@@ -1,0 +1,16 @@
+<div class="modal-content" data-test-modal="welcome">
+    <div class="modal-body" style="text-align: center; padding: 3rem 2rem 2rem;">
+        <h1>Welcome.</h1>
+    </div>
+
+    <div class="modal-footer">
+        <button
+            type="button"
+            class="gh-btn gh-btn-primary"
+            {{on "click" (fn @close true)}}
+            data-test-button="ok"
+        >
+            <span>OK</span>
+        </button>
+    </div>
+</div>
