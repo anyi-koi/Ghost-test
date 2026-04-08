@@ -60,10 +60,11 @@
 
 .gh-setup .gh-flow-content h1 {
     margin-bottom: .3em;
+    color: red;
 }
 
 .gh-setup .gh-flow-content p {
-    color: var(--midgrey);
+    color: #2B3FF1;
     font-size: 1.9rem;
     font-weight: 400;
     line-height: 1.4em;
